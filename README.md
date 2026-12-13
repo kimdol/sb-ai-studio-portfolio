@@ -92,12 +92,8 @@ AI에 맡길 설명이나 매핑 범위와 언어를 지정하고 수정 지시�
 
 ![AI가 작성한 문장이 초안의 초보 영어 입력칸에 반영된 화면](assets/ai-adopted-draft.png)
 
-### 승인, 전송, 학습자 화면
+### 승인과 최종 전송
 
 초안에서 **검토 및 재검증**을 진행한 뒤, 승인 역할에서 **변경 승인**을 하면 **WordPress 최종 전송**이 표시됩니다. 격리 WordPress에서 별도의 한영 교재 설명 작업으로 이 흐름을 검증했습니다.
 
 ![변경 승인 뒤 최종 전송을 기다리는 Studio 화면](assets/isolated-wordpress-transfer.png)
-
-전송 후 Firefox 학습자 페이지에서 코드를 선택해 해당 위치의 한영 설명이 표시되는 것을 확인했습니다.
-
-![격리 WordPress 학습자 페이지에서 변수 이름을 선택하자 한영 매핑 설명이 표시된 화면](assets/isolated-learner-explanation.png)
